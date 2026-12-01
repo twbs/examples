@@ -16,7 +16,7 @@
   "dependencies": {
     "@floating-ui/dom": "^1.8.0",
     "bootstrap": "^6.0.0-alpha.2",
-    "sass": "^1.107.1"
+    "sass": "^1.108.2"
   },
   "devDependencies": {
     "@parcel/transformer-sass": "^2.16.4",
