@@ -37,7 +37,7 @@ export default {
   <h2>Guides</h2>
   <p>Read more detailed instructions and documentation on using or contributing to Bootstrap.</p>
 
-  <ul class="ps-0 list-style-none">
+  <ul class="ps-0">
     <!-- TODO fix later -->
     <!-- eslint-disable-next-line vue/valid-v-for -->
     <GuideItem
