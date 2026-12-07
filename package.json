@@ -6,6 +6,9 @@
   "repository": "twbs/examples",
   "license": "MIT",
   "scripts": {
-    "build:preview": "node scripts/build-preview.mjs --install"
+    "build:preview": "node scripts/build-preview.mjs --install",
+    "clean": "node scripts/maintenance.mjs clean",
+    "clean:locks": "node scripts/maintenance.mjs clean --locks",
+    "update:deps": "node scripts/maintenance.mjs update"
   }
 }

@@ -30,6 +30,16 @@
 - [Webpack](webpack/) - Import and bundle Sass and JS with Webpack
 - PurgeCSS - import sass w/ purgecss and js via npm
 
+## Maintenance
+
+The following root scripts operate on every example with its own `package.json`:
+
+- `npm run clean` removes each example's `node_modules` directory.
+- `npm run clean:locks` also removes every example's `package-lock.json` file. Reinstall dependencies before building an example again.
+- `npm run update:deps` runs `npm update` in each example.
+
+Add `-- --dry-run` to `clean` or `update:deps` to print the planned work without changing files.
+
 ## License
 
 Licensed under the [MIT License](LICENSE).
