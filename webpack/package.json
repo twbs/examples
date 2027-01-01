@@ -14,7 +14,7 @@
     "test": "npm run build"
   },
   "dependencies": {
-    "@floating-ui/dom": "^1.8.0",
+    "@floating-ui/dom": "^1.8.1",
     "bootstrap": "^6.0.0-alpha.2"
   },
   "devDependencies": {
